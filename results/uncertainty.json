@@ -1,0 +1,15 @@
+{
+  "xgboost_auc_95_ci": [
+    0.7011926440563603,
+    0.7363677295103414
+  ],
+  "auc_difference_95_ci": [
+    0.002911756529164572,
+    0.018288245866486384
+  ],
+  "profit_difference_95_ci": [
+    -10274648.276250001,
+    7568032.499999996
+  ],
+  "bootstrap_note": "Paired test-set resampling; excludes model and threshold training uncertainty."
+}

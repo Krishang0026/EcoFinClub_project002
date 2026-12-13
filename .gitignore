@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/raw/
+results/*.pkl
+results/*.joblib
+results/*predictions.csv

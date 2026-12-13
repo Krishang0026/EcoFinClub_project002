@@ -1,0 +1,9 @@
+{
+  "filtered_payment_rows": 1468282,
+  "installment_keys": 1393647,
+  "installments_with_multiple_rows": 72913,
+  "rows_in_multirow_installments": 147548,
+  "missing_amount_payment": 0,
+  "missing_amount_installment": 0,
+  "note": "Multirow installment events mean row-level shortfall is not an installment-level unpaid rate."
+}

@@ -1,0 +1,25 @@
+{
+  "logistic": {
+    "auc": 0.7080931902112239,
+    "brier": 0.08581002911834715,
+    "average_precision": 0.2172291353318016
+  },
+  "xgboost": {
+    "auc": 0.7188310361148308,
+    "brier": 0.0851949155330658,
+    "average_precision": 0.23154150226717943
+  },
+  "scenario": {
+    "margin": 0.15,
+    "loss_given_default": 0.6,
+    "validation_cutoff": 0.16388210654258728,
+    "test_approval_rate": 0.8322353475692867,
+    "test_simulated_profit": 415098124.2,
+    "approve_all_simulated_profit": 391134629.92499995
+  },
+  "profit_regression": {
+    "validation_cutoff": 7424.66015625,
+    "test_approval_rate": 0.8517719218537029,
+    "test_simulated_profit": 414191425.72499996
+  }
+}

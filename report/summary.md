@@ -1,0 +1,3 @@
+# What repayment history adds
+
+On 44,020 Home Credit applicants without a bureau match, pre-application payment and loan history raised held-out AUC from 0.652 to 0.680 without external scores. Under simulated 3% and 27% margins and 60% loss, profit regression gained 5,808 units per applicant over a single risk cutoff. Giving the risk model the same contract economics recovered 5,404 units. Much of the apparent advantage came from using contract terms in the decision. A small separate sample of resolved LendingClub loans favored the default policy. The evidence supports modeling risk and comparing policies, while validating individual credit limits requires additional data.

@@ -1,0 +1,32 @@
+{
+  "base": {
+    "auc": 0.6517004579686242,
+    "brier": 0.0885595828294754
+  },
+  "behavior": {
+    "auc": 0.6796059929511211,
+    "brier": 0.08718070387840271
+  },
+  "external": {
+    "auc": 0.714316806380499,
+    "brier": 0.0853399783372879
+  },
+  "both": {
+    "auc": 0.7328719181366724,
+    "brier": 0.084098219871521
+  },
+  "behavior_minus_base_auc_ci": [
+    0.015131844419155424,
+    0.0406100498923911
+  ],
+  "both_minus_external_auc_ci": [
+    0.01094989126791003,
+    0.02658452856091894
+  ],
+  "sample": {
+    "no_bureau": 44020,
+    "with_preapplication_installments": 41322,
+    "payment_rows": 1358960,
+    "installments": 1286801
+  }
+}
